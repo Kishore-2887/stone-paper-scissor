@@ -1,0 +1,80 @@
+.container {
+  text-align: center;
+  margin-top: 10px;
+  color: white;
+  animation: popin 0.5s ease-out;
+}
+
+.trophyWrapper {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.trophy {
+  font-size: 450px;
+  margin: 0;
+  line-height: 1;
+  text-shadow: 0 0 40px rgba(255, 215, 0, 0.5), 0 0 100px rgba(255, 215, 0, 0.8);
+  animation: bounce 2s infinite ease-in-out;
+  position: relative;
+  z-index: 2;
+}
+
+.star {
+  position: absolute;
+  color: #fff;
+  opacity: 0.8;
+  filter: grayscale(100%) brightness(200%);
+  animation: twinkle 1.5s infinite alternate;
+}
+
+.star1 { top: 0px; left: -20px; font-size: 25px; animation-delay: 0.1s; }
+.star2 { top: 120px; left: -80px; font-size: 35px; animation-delay: 0.3s; }
+.star3 { bottom: 100px; left: -40px; font-size: 20px; animation-delay: 0.5s; }
+.star4 { top: 50px; right: -50px; font-size: 30px; animation-delay: 0.2s; }
+.star5 { bottom: 80px; right: -70px; font-size: 28px; animation-delay: 0.4s; }
+
+@keyframes twinkle {
+  0% { transform: scale(0.8); opacity: 0.3; }
+  100% { transform: scale(1.2); opacity: 1; }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-40px); }
+}
+
+.container h1 {
+  font-size: 70px;
+  margin: 20px 0 10px;
+  letter-spacing: 5px;
+}
+
+.container p {
+  font-size: 24px;
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+}
+
+.container button {
+  padding: 15px 40px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+  background: white;
+  color: #8cc461;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.container button:hover {
+  transform: scale(1.05);
+  color: red;
+}
+
+@keyframes popin {
+  0% { transform: scale(0.5); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}

@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  font-family: 'Barlow Semi Condensed', sans-serif;
+  background: #8cc461;
+  color: white;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.bottom-right-container {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: flex;
+  gap: 20px;
+  z-index: 10;
+}
+
+.rules-global-btn,
+.next-global-btn {
+  padding: 10px 30px;
+  border-radius: 8px;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  font-weight: bold;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.rules-global-btn:hover,
+.next-global-btn:hover {
+  background: white;
+  color: #8cc461;
+}
